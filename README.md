@@ -89,12 +89,24 @@ Therefore, random-split performance alone may overestimate the model's predictiv
 
 ## 8. Project Structure
 
-- `src/`: Main Python program
-- `notebooks/`: Jupyter analysis notebook
-- `data/`: Authorised local dataset (not uploaded)
-- `results/`: Model evaluation tables and figures
+The GitHub repository contains the following files:
+
+- `main.py`: Main Python program for data processing, model training and evaluation
+- `heat_transfer_analysis.ipynb`: Jupyter Notebook for data analysis and visualisation
+- `feature_importance.csv` and `feature_importance.png`: Feature importance results
+- `grouped_feature_importance.csv` and `grouped_feature_importance.png`: Feature importance under grouped validation
+- `random_split_results.csv`: Random split evaluation results
+- `grouped_split_results.csv`: Grouped split evaluation results
+- `model_comparison_results.csv`: Model performance comparison
+- `prediction_plot.png`: Prediction results visualisation
+- `grouped_validation_plot.png`: Grouped validation visualisation
+- `residual_analysis.png`: Residual analysis
+- `refrigerant_generalisation_analysis.csv`: Refrigerant generalisation analysis
+- `source_sheet_error_analysis.csv`: Prediction error analysis by source sheet
 - `requirements.txt`: Required Python packages
 - `.gitignore`: Files excluded from version control
+
+The original dataset is stored locally and is not included in the public repository.
 
 ## 9. Installation
 
@@ -106,11 +118,18 @@ pip install -r requirements.txt
 
 ## 10. Usage
 
-Place the authorised dataset in `data/boiling_data.xlsx`, then run:
+1. Download or clone this repository.
+2. Install the required Python packages:
 
-```bash
-python src/main.py
-```
+   `pip install -r requirements.txt`
+
+3. Place the authorised dataset in the local data folder:
+
+   `data/boiling_data.xlsx`
+
+4. Run the main program from the project root directory:
+
+   `python main.py`
 
 The program performs data preparation, model training, evaluation and result generation.
 
