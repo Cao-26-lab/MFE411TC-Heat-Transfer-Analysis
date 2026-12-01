@@ -18,7 +18,7 @@ The project uses an authorised experimental heat transfer dataset.
 
 The original dataset is not included in this repository due to data governance requirements.
 
-Place the authorised Excel file at:
+Create a local data folder and place the authorised Excel file at:
 
 `data/boiling_data.xlsx`
 
@@ -70,20 +70,20 @@ The evaluation metrics are:
 | Model | R2 | MAE | RMSE | MAPE (%) |
 |---|---:|---:|---:|---:|
 | Linear Regression | 0.539 | 3069.155 | 4483.078 | 44.915 |
-| Random Forest | 0.957 | 699.641 | 1368.712 | 8.997 |
+| Random Forest | 0.957 | 699.960 | 1368.080 | 8.997 |
 
 ### Source-based Grouped Split
 
 | Model | R2 | MAE | RMSE | MAPE (%) |
 |---|---:|---:|---:|---:|
 | Linear Regression | 0.297 | 5077.444 | 7343.677 | 39.172 |
-| Random Forest | -0.158 | 6104.758 | 9424.177 | 37.897 |
+| Random Forest | -0.151 | 6087.692 | 9395.776 | 37.753 |
 
 ### Discussion
 
 Random Forest performs substantially better than Linear Regression under random splitting.
 
-However, its R2 decreases to -0.158 under source-based grouped validation. This indicates that the model does not generalise reliably to unseen experimental sources under the current setup.
+However, its R2 decreases to -0.151 under source-based grouped validation. This indicates that the model does not generalise reliably to unseen experimental sources under the current setup.
 
 Therefore, random-split performance alone may overestimate the model's predictive ability on new experimental sources.
 
